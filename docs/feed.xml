@@ -7,6 +7,14 @@
     <description>Resumos em áudio dos Informativos de Jurisprudência do STJ e do STF, gerados por IA para estudo.</description>
     <itunes:author>Informativos em áudio</itunes:author>
     <itunes:explicit>false</itunes:explicit>
-
+    <item>
+      <title>STF - Informativo 1238</title>
+      <description>STF, Informativo de Jurisprudência n. 1238. Fonte oficial: https://www.stf.jus.br/arquivo/cms/informativoSTF/anexo/Informativo_PDF/Informativo_stf_1238.pdf. Resumo gerado por IA a partir do texto do informativo; confira a tese no original antes de citar.
+Julgados: 1. Sigilo de dados cadastrais de envolvidos e testemunhas em registros de ocorrência policial; 2. Inconstitucionalidade formal e material da alteração das regras de eleição dos órgãos diretivos de Tribunais de Justiça; 3. Instituição da Microrregião de Águas e Esgoto do Pará; 4. Tribunal de Contas estadual: verbas indenizatórias mensais desvinculadas de despesas efetivas; 5. Honorários advocatícios sucumbenciais: dispensa do pagamento na hipótese de adesão ao Programa de Regularidade Fiscal de 2026</description>
+      <enclosure url="https://pheliperibeiros.github.io/ScrapDeInformativos/episodes/stf-1238.mp3" length="3107952" type="audio/mpeg"/>
+      <guid isPermaLink="false">stf-1238</guid>
+      <pubDate>Mon, 30 Nov 2026 15:40:29 +0000</pubDate>
+      <itunes:duration>517</itunes:duration>
+    </item>
   </channel>
 </rss>
