@@ -31,7 +31,7 @@ OWNER, _, REPO = os.environ.get("GITHUB_REPOSITORY", "usuario/repo").partition("
 BASE_URL = os.environ.get("BASE_URL", f"https://{OWNER}.github.io/{REPO}").rstrip("/")
 
 VOICE = os.environ.get("TTS_VOICE", "pt-BR-FranciscaNeural")  # ou pt-BR-AntonioNeural
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 # "informativo": 1 episódio por edição (julgados em sequência) | "caso": 1 episódio por julgado
 EPISODE_MODE = os.environ.get("EPISODE_MODE", "informativo")
 MAX_PER_RUN = int(os.environ.get("MAX_PER_RUN", "3"))  # edições por tribunal em cada execução
