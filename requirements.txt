@@ -1,0 +1,5 @@
+requests
+pymupdf
+google-genai
+edge-tts
+mutagen
