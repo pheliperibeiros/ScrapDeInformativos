@@ -8,6 +8,15 @@
     <itunes:author>Informativos em áudio</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>STF - Informativo 1239</title>
+      <description>STF, Informativo de Jurisprudência n. 1239. Fonte oficial: https://www.stf.jus.br/arquivo/cms/informativoSTF/anexo/Informativo_PDF/Informativo_stf_1239.pdf. Resumo gerado por IA a partir do texto do informativo; confira a tese no original antes de citar.
+Julgados: 1. Inconstitucionalidade de registro cartorário obrigatório para a transferência de propriedade de veículo automotor; 2. Poderes investigatórios do Ministério Público: criação do Gaeco Nacional; 3. Redução dos honorários advocatícios em programa de incentivo à regularização de débitos tributários estaduais; 4. Renegociação, no âmbito estadual, de débitos decorrentes de despesas empenhadas e liquidadas relativas aos exercícios financeiros de 2023 e de anos anteriores; 5. Escusas absolutórias nos crimes patrimoniais praticados entre familiares</description>
+      <enclosure url="https://pheliperibeiros.github.io/ScrapDeInformativos/episodes/stf-1239.mp3" length="3022416" type="audio/mpeg"/>
+      <guid isPermaLink="false">stf-1239</guid>
+      <pubDate>Fri, 04 Dec 2026 20:19:55 +0000</pubDate>
+      <itunes:duration>503</itunes:duration>
+    </item>
+    <item>
       <title>STF - Informativo 1238</title>
       <description>STF, Informativo de Jurisprudência n. 1238. Fonte oficial: https://www.stf.jus.br/arquivo/cms/informativoSTF/anexo/Informativo_PDF/Informativo_stf_1238.pdf. Resumo gerado por IA a partir do texto do informativo; confira a tese no original antes de citar.
 Julgados: 1. Sigilo de dados cadastrais de envolvidos e testemunhas em registros de ocorrência policial; 2. Inconstitucionalidade formal e material da alteração das regras de eleição dos órgãos diretivos de Tribunais de Justiça; 3. Instituição da Microrregião de Águas e Esgoto do Pará; 4. Tribunal de Contas estadual: verbas indenizatórias mensais desvinculadas de despesas efetivas; 5. Honorários advocatícios sucumbenciais: dispensa do pagamento na hipótese de adesão ao Programa de Regularidade Fiscal de 2026</description>
